@@ -1,4 +1,4 @@
-module monitoring-cpu-frontend
+module monitoring-cpu-backend
 
 go 1.24.0
 
